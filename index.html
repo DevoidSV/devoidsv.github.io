@@ -179,16 +179,27 @@
       border: 1px solid var(--border);
       border-radius: var(--radius);
       padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
     }
 
     .card h3 {
       font-size: 1.1rem;
-      margin-bottom: 0.5rem;
     }
 
     .card p {
       color: var(--muted);
       font-size: 0.95rem;
+      flex: 1;
+    }
+
+    .card-links {
+      display: flex;
+      gap: 1rem;
+      margin-top: 0.5rem;
+      font-size: 0.9rem;
+      font-weight: 600;
     }
 
     footer {
@@ -232,8 +243,12 @@
         <h2 class="section-title">Featured</h2>
         <div class="grid">
           <article class="card">
-            <h3>Project One</h3>
-            <p>Short description of a project, tool, or experiment you want to highlight.</p>
+            <h3>KTaNE Terminal</h3>
+            <p>A web based guide and solve tool for Keep Talking and Nobody Explodes.</p>
+            <div class="card-links">
+              <a href="https://pr52.net/ktane-terminal/">Open App</a>
+              <a href="https://github.com/devoidsv/ktane-terminal" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
           </article>
           <article class="card">
             <h3>Project Two</h3>
