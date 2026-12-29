@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pr52.net/sitemap.xml
+Sitemap: https://pr52.net/morsify/sitemap.xml
